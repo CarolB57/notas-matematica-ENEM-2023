@@ -1,5 +1,5 @@
 
-# Previsão da nota de Matemática no ENEM 2023 a partir do perfil socioeconômico
+# Aplicação de Modelos de Regressão para Predição de Notas de Matemática no ENEM 2023
 
 Este projeto investiga **como o perfil socioeconômico e escolar de quem está concluindo o ensino médio se relaciona com a nota de Matemática no ENEM**. Usando os microdados do ENEM 2023, divulgados pelo INEP, três modelos de regressão foram treinados e comparados: **Ridge**, **Random Forest** e **LightGBM**.
 
